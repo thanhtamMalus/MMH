@@ -1,7 +1,0 @@
-offset=192
-bit=2
-pass_bit=0
-fail_bit=1
-pass_byte=0x73
-fail_byte=0x7f
-diff_bytes=62
