@@ -305,3 +305,54 @@ hashkiller.io, crack station,hashmob.net, md5
 task tiếp theo: ktra xem mkhau mình lộ chưa
 
 task tuần này: thỏa thuận khóa, hmac trao đổi mess (k bị sửa), làm pair
+
+# Lab 5: HAsh and PKI
+
+task a: code hàm hash (Sha2,Sha3) dùng đc thư viện
+task b: compile code to so/dll and import to progamming language (python)
+task c: hash sha2 cryptoanalysis, collision attack(tool hash pum, hash class) and legth extension attack
+task d:request digital cer and free domain name and CA by zerossl
+task e: Deploy https for Apache server or NGX server using digital cert in D
+
+hack md5,sha1. found collsion
+chứng minh đc md5 và sha1 hết thời
+tool different
+
+- tìm hiểu cách build thành dll/so, cùng 1 code có thể build file exe hoặc dll/so tùy muốn, dùng để dll/so có thể shafe các ngôn ngữ code khác. triển khai cloud, đóng gói triển khai. -> mục đích chính của mmh.
+
+mấy lab trc build thêm marco expo ra hàm gì
+
+bonus là dùng tool hoặc viết sha1
+tải file thầy về làm
+viết báo cáo full 5 task
+
+chạy report thì phải đủ 2 loại 
+
+task 2 đoạn code python/c, dài tầm nửa trang, sửa dòng lệnh để cho nó check xem conflict
+
+về tìm hiểu lại và chạy cả 2 máy
+
+```
+Build/run hasclash for window
+1.  clone hashclash from github
+git clone https://github.com/cr-marcstevens/hashclash
+
+2. Copile makefile into hashclash and cpc_window.sh and generic_ipc_windows.sh in hashclash\scripts
+3. Install boots foe mingw64
+Install pacman -S mingw-w64-x86_64-boost
+4. Complier (run cmd in hashclash)
+make CXX=g++
+5. Using tool
+MD5 collision
+C:\msys64\usr\bin\bash.exe scripts/generic_ipc_windows.sh <path to prefix.bin>
+C:\msys64\usr\bin\bash.exe scripts/cpc_window.sh <path prefix file1.bin> <path prefix file2.bin>
+```
+
+![](img/lab5.png)
+
+chạy hexdump
+
+chạy đc https của mình
+
+bonus: java -> mảng di động
+JNI, JNA

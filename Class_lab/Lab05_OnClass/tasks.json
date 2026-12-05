@@ -1,0 +1,23 @@
+{
+    "type": "shell",
+    "label": "C/C++: build active file to DLL (MinGW)",
+    "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+    "args": [
+        "-std=c++17",
+        "-O2",
+        "-DNDEBUG",
+        "-shared",                                              // tao DLL thay vi exe
+        "${file}",
+        "-o", "${fileDirname}\\${fileBasenameNoExtension}.dll", // shalib.cpp -> shalib.dll
+        "-ID:\\cryptolib2026\\openssl\\gcc\\include",
+        "-LD:\\cryptolib2026\\openssl\\gcc\\lib64",
+        "-l:libcrypto.a",                                       // link tinh: khong can libcrypto-3-x64.dll
+        "-lws2_32", "-lcrypt32", "-lbcrypt",
+        "-static-libgcc", "-static-libstdc++",
+        "-Wall"
+    ],
+    "options": { "cwd": "${fileDirname}" },
+    "problemMatcher": ["$gcc"],
+    "group": { "kind": "build", "isDefault": true },
+    "detail": "Build shared library (.dll) with static OpenSSL"
+}
