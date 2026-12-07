@@ -356,3 +356,32 @@ chạy đc https của mình
 
 bonus: java -> mảng di động
 JNI, JNA
+
+# week 11
+
+
+# week 12
+1) vì sao triển khai chữ kí số lại khó khăn
+- mỗi lần kí sinh ra  1 giá trị khác nhau, bỏ gtri random vap2, đổi 1 thành phân là tất cả phần hash ra đều bị thay đổi
+- 
+
+- không bao giờ để lộ raw, phải padding
+
+có 2 loãi padding: tĩnh(thêm và mess ban đầu, k bị attack), 
+
+vì sao pss encoding lại random-> nó giấu salt
+
+
+kí 1 lần, verifi nhiều lần
+
+chú ý triển khai CA
+
+btvn: làm chính xác domain, xem root là ai, node lá là gì (server, service)
+
+design hệ thống phân cấp ca(?), ai là root,ca,ra,node dùng, lá....
+
+chú ý các chuẩn kháng lượng tử (ML-DSA...SLH-DSA...) bắt buộc phải triển khai
+
+# Lab 06: thuật toán kháng lượng tử
+
+triển khai, setting k bị failure

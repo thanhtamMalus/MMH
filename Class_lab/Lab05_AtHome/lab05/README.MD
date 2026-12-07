@@ -97,8 +97,8 @@ Mở **PowerShell** tại thư mục gốc `lab05`:
 ```powershell
 cd [path]\lab05
 Remove-Item -Recurse -Force build -ErrorAction SilentlyContinue
-cmake -S . -B build -G "MinGW Makefiles" -DOPENSSL_ROOT_DIR="D:/cryptolib2026/openssl/gcc"
-cmake --build build -j
+cmake -S . -B build -G "MinGW Makefiles" -DOPENSSL_ROOT_DIR="path to root of openssl"
+cmake --build build 
 
 ```
 
